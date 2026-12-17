@@ -1,0 +1,36 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Floor Management</title>
+    <link rel="stylesheet" href="styles/management.css">
+</head>
+<body>
+
+<header>
+    <h2>Hostel Management</h2>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="blocks.html">Blocks</a>
+        <a href="floors.html">Floors</a>
+        <a href="rooms.html">Rooms</a>
+        <a href="students.html">Students</a>
+        <a href="explorer.html">Explorer</a>
+    </nav>
+</header>
+
+<main class="management" data-page="floors">
+    <h1>Floor Management</h1>
+    <p>Add floors under their respective hostel blocks.</p>
+
+    <div id="management-form"></div>
+    <p id="message" role="status"></p>
+    <div id="management-table"></div>
+</main>
+
+<script src="script/hostel-data.js"></script>
+<script src="script/management.js"></script>
+</body>
+</html>

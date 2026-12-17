@@ -1,0 +1,36 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management</title>
+    <link rel="stylesheet" href="styles/management.css">
+</head>
+<body>
+
+<header>
+    <h2>Hostel Management</h2>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="blocks.html">Blocks</a>
+        <a href="floors.html">Floors</a>
+        <a href="rooms.html">Rooms</a>
+        <a href="students.html">Students</a>
+        <a href="explorer.html">Explorer</a>
+    </nav>
+</header>
+
+<main class="management" data-page="students">
+    <h1>Student Management</h1>
+    <p>Register students and assign them to available rooms.</p>
+
+    <div id="management-form"></div>
+    <p id="message" role="status"></p>
+    <div id="management-table"></div>
+</main>
+
+<script src="script/hostel-data.js"></script>
+<script src="script/management.js"></script>
+</body>
+</html>
